@@ -63,3 +63,7 @@ schema stops churning.
 | Service                      | `df98ad38-b0b8-44c0-bd88-905db2d6b365` |
 | RPC_TX (Flipper → phone)     | `7a30f8d0-2a4e-43b7-a383-1f786173991b` |
 | RPC_RX (phone → Flipper)     | `902dac74-55ba-46d4-8ff4-6d40893ae052` |
+
+## License
+
+BSD 3-Clause. See [LICENSE](LICENSE).
